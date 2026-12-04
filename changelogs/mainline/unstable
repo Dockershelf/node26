@@ -1,3 +1,9 @@
+nodejs-26 (26.14.0-1+unstable1) unstable; urgency=medium
+
+  * Update to v26.14.0.
+
+ -- Luis Alejandro Martínez Faneyth <luis@luisalejandro.org>  Fri, 04 Dec 2026 07:04:45 +0000
+
 nodejs-26 (26.13.1-1+unstable1) unstable; urgency=medium
 
   * Update to v26.13.1.
